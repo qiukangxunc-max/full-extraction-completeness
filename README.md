@@ -30,13 +30,23 @@
 |---|---|---|---|---|---|---|
 | 001 | 示例条目 | 视频 | 转写全文 | 抽帧 12 张 | 完成 | 1 处价格待核 |
 
+## 安装（引流版）
+
+本仓库 `skills/full-extraction-completeness/SKILL.md` 是引流版（框架＋样例），可直接装入 Agent：
+
+```bash
+npx skills add qiukangxunc-max/full-extraction-completeness
+```
+
+或作为插件市场添加：`/plugin marketplace add qiukangxunc-max/full-extraction-completeness`
+
 ## 完整版
 
-本仓库是框架与样本。完整版含枚举边界处理、抽帧密度参考、存疑标注规范、提取稿质量标准与自检清单，作为可直接装入 Agent 的 Skill 提供：
+完整版含枚举边界处理、抽帧密度参考、存疑标注规范、提取稿质量标准与自检清单，作为可直接装入 Agent 的 Skill 在付费渠道提供：
 
 - 官网：[cansonqiu.com](https://cansonqiu.com)
-- 支付宝 SkillPay 搜索「内容全量整理」
+- 支付宝 SkillPay 搜索「内容全量整理」（29.9 元买断）
 
 ## 协议
 
-本仓库内容采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans) 协议，见 [LICENSE](LICENSE)：可自由分享与改编，须署名出处，不得用于商业用途。
+本仓库内容采用 MIT 协议，见 [LICENSE](LICENSE)。

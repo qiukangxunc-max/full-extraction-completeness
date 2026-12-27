@@ -1,0 +1,12 @@
+{
+  "skills": [
+    {
+      "name": "full-extraction-completeness",
+      "description": "Ledger-first full extraction with dual-track capture and count-based acceptance.",
+      "version": "1.0.0",
+      "source": "github:qiukangxunc-max/full-extraction-completeness",
+      "path": "skills/full-extraction-completeness",
+      "install": "npx skills add qiukangxunc-max/full-extraction-completeness"
+    }
+  ]
+}

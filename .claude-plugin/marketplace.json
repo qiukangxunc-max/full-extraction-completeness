@@ -1,0 +1,23 @@
+{
+  "name": "full-extraction-completeness",
+  "owner": {
+    "name": "qiukangxunc-max",
+    "url": "https://github.com/qiukangxunc-max"
+  },
+  "metadata": {
+    "description": "Ledger-first full extraction with dual-track capture and count-based acceptance.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "full-extraction-completeness",
+      "description": "Ledger-first full extraction with dual-track capture and count-based acceptance.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/full-extraction-completeness"
+      ]
+    }
+  ]
+}
